@@ -1,6 +1,6 @@
-**This is the documentation of the Stripe API-Balance functionality**
 
-#Introduction [What is Stripe, Whats this Stripe API all about? What is this API used for?]
+
+#Introduction 
 
 Stripe is a financial services and software as a service company (Saas) that provides a platform for businesses to accept online payments, manage revenue and automate financial processes. They are essentially an infrastructure for businesses to handle their finances on the internet.
 
