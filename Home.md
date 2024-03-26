@@ -29,14 +29,15 @@ The above step creates a new environment to be used for the API
 
 
 ## Request and Response of the Stripe API-'Balance' functionality 
+
 The functionality that we are creating the document for is called 'Balance'.As a developer using the stripe API one can-Check the balance on Credit card
 
-## REQUEST
+###  REQUEST
 GET operation
 The only possible operation is the GET operation in this functionality
 End-point for this operation is-{{baseUrl}}/v1/balance
 
-### RESPONSE
+###  RESPONSE
 {
     "object": "balance",
     "available": [
