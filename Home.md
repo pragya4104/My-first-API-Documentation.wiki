@@ -13,7 +13,7 @@ The Stripe API is the core tool that allows businesses to integrate Stripe's fun
 To connect to the Stripe API, you need to use the url-https://api.stripe.com/
 You also need to register for an account on stripe.com to get  full access.
 
-## ### How to Authenticate to the Stripe API
+## How to Authenticate to the Stripe API
 Follow the below steps-
 1. Login to Stripe
 2. Search for 'API keys'
@@ -59,7 +59,7 @@ End-point for this operation is-{{baseUrl}}/v1/balance
     ]
 }
 
-## ##### Parameters-
+## Parameters-
 When we use the parameter-Parameter 1 then the below response is obtained
 
 ### **PARAMETER-Parameter 1**
