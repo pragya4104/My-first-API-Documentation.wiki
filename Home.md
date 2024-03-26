@@ -1,6 +1,6 @@
 # Documentation for Stripe API
 
-#Introduction 
+## #Introduction 
 
 Stripe is a financial services and software as a service company (Saas) that provides a platform for businesses to accept online payments, manage revenue and automate financial processes. They are essentially an infrastructure for businesses to handle their finances on the internet.
 
@@ -13,7 +13,7 @@ The Stripe API is the core tool that allows businesses to integrate Stripe's fun
 To connect to the Stripe API, you need to use the url-https://api.stripe.com/
 You also need to register for an account on stripe.com to get  full access.
 
-### How to Authenticate to the Stripe API
+## ### How to Authenticate to the Stripe API
 Follow the below steps-
 1. Login to Stripe
 2. Search for 'API keys'
@@ -27,15 +27,15 @@ The above step creates a new environment to be used for the API
 9. In Postman , go to collections , click on Stripe API and click on Authorization , choose the type-Bearer Token and put the token into the Token input box ( as shown below in the image) 
 <img width="948" alt="image" src="https://github.com/pragya4104/My-first-API-Documentation/assets/76405919/ac52c6d8-3020-43c0-858b-dd97c725750d">
 
-#### Request and Response of the Stripe API-'Balance' functionality
+**#### Request and Response of the Stripe API-'Balance' functionality**
 The functionality that we are creating the document for is called 'Balance'.As a developer using the stripe API one can-Check the balance on Credit card
 
-**REQUEST-**
+### **REQUEST-**
 GET operation
 The only possible operation is the GET operation in this functionality
 End-point for this operation is-{{baseUrl}}/v1/balance
 
-**RESPONSE-**
+### **RESPONSE-**
 {
     "object": "balance",
     "available": [
@@ -59,11 +59,11 @@ End-point for this operation is-{{baseUrl}}/v1/balance
     ]
 }
 
-##### Parameters-
+## ##### Parameters-
 When we use the parameter-Parameter 1 then the below response is obtained
 
-**PARAMETER-Parameter 1**
-****RESPONSE-****
+### **PARAMETER-Parameter 1**
+### ****RESPONSE-****
 {
     "error": {
         "code": "parameter_unknown",
@@ -75,4 +75,4 @@ When we use the parameter-Parameter 1 then the below response is obtained
     }
 }
 
-                                                               END OF DOCUMENT 
+                                                               ## ## END OF DOCUMENT 
